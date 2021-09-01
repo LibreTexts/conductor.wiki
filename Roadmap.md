@@ -19,6 +19,7 @@
 # Medium Priority
 * **Commons**
     * Summary in Book View
+    * Tailor Subject filter listings to the currently selected Library
 
 * **Conductor**
     * Mailgun integration (announcements, signup, etc.)
@@ -32,3 +33,7 @@
 
 # Lower Priority
 * Table of Contents in Book View
+
+# To Review
+* Ensure Harvest Request infrastructure is ready, then update [harvest.libretexts.org](harvest.libretexts.org)
+* Ensure Adoption Report infrastructure is ready, then update [adopt.libretexts.org](adopt.libretexts.org)
