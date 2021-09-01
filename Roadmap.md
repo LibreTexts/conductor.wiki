@@ -4,12 +4,18 @@
         * Ensure Campus Commons interface is ready
         * Implement campus-specific catalogs server-side
         * Enable/Disable Books on Campus Commons
+        * Show results only after initial search
+        * Institution = Affiliation
     * Collections
         * Collection View in Commons
         * Collections Cover Photos (review)
+        * Pre-loaded collections for OER Programs (on LibreCommons)
 * **Conductor**
     * Collections
         * Remove resource from Collection
+    * *Authentication*
+        * SSO Authentication (In Progress)
+        * Registration
 
 
 # Medium Priority
@@ -24,9 +30,6 @@
         * Change Password
     * Login
         * Reset Password
-    * *Authentication*
-        * SSO Authentication (In Progress)
-        * Registration
 
 
 # Lower Priority
