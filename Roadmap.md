@@ -15,14 +15,19 @@ This Roadmap lists development tasks and _planned_ changes to the Conductor plat
     * Collections
         * Collection View in Commons
         * Collections Cover Photos (review)
-        * Pre-loaded collections for OER Programs (on LibreCommons)
+        * (LibreCommons) Auto-generated collections for OER Programs (review: approved publishers)
+        * (Campus Commons) Campus Collections for Educational Systems
     * Homework
         * Rename "ADAPT" to "Homework"
         * Import a local copy of ADAPT Commons and refresh nightly to limit service outage impacts
+        * Individual ADAPT pages?
         * Prepare for LibreStudio listings
 * **Conductor**
+    * Organizations
+        * Ensure Organization data is being refreshed if missing
     * Collections
         * Remove resource from Collection
+        * Collection privacy: private, public, campus
     * *Authentication*
         * SSO Authentication (In Progress)
         * Registration
@@ -31,6 +36,7 @@ This Roadmap lists development tasks and _planned_ changes to the Conductor plat
 
 # Medium Priority
 * **Commons**
+    * Statistics (review: disable on Campus Commons?)
     * Summary in Book View
     * Tailor Subject filter listings to the currently selected Library
     * Investigate adding Learning Objects to the Catalog
