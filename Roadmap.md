@@ -1,6 +1,14 @@
+This Roadmap lists development tasks and _planned_ changes to the Conductor platform, organized by priority. For a nightly list of changes, see the [Changelog](https://github.com/LibreTexts/conductor/blob/master/CHANGELOG.md). 
+
 # High Priority
 * **Commons**
+    * Layout
+        * Reduce banner image size
+        * Fix default banner image issue
     * Catalog(s)
+        * "Reset search" button
+        * Filters layout redesign (and hide by default)
+        * "Campus Bookshelves"/"Central Bookselves"/"Learning Objects" Filter
         * Ensure Campus Commons interface is ready
         * Implement campus-specific catalogs server-side
         * Enable/Disable Books on Campus Commons
@@ -8,18 +16,24 @@
         * Collection View in Commons
         * Collections Cover Photos (review)
         * Pre-loaded collections for OER Programs (on LibreCommons)
+    * Homework
+        * Rename "ADAPT" to "Homework"
+        * Import a local copy of ADAPT Commons and refresh nightly to limit service outage impacts
+        * Prepare for LibreStudio listings
 * **Conductor**
     * Collections
         * Remove resource from Collection
     * *Authentication*
         * SSO Authentication (In Progress)
         * Registration
+        * Disable SSO/Registration temporarily
 
 
 # Medium Priority
 * **Commons**
     * Summary in Book View
     * Tailor Subject filter listings to the currently selected Library
+    * Investigate adding Learning Objects to the Catalog
 
 * **Conductor**
     * Mailgun integration (announcements, signup, etc.)
