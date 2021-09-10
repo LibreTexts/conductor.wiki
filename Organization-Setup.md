@@ -1,0 +1,15 @@
+Information needed to setup a Campus Commons & Conductor instance:
+* **Organization Subdomain**: This value is used to place the Campus Commons on the `libretexts.org` subdomain, e.g. `uconductor.libretexts.org`. _This value should be chosen in cooperation with the LibreTexts team._
+* **Name**: The organization's full name, e.g. "The University of Conductor".
+* **Short Name**: The organization's shortened name, e.g. "U of Conductor". _If the organization does not have a common shortened name, it is acceptable to use the Name in place._
+* **Abbreviation**: The organization's abbreviation, e.g. "UoC". _If the organization does not have a common abbreviation, it is acceptable to use the Name or Short Name in place._
+* Text:
+  * **Campus Commons Welcome Header**: An emphasized string of text placed at the top of the Catalog Search interface, used to welcome users to the Campus Commons, e.g. "The World's Most Popular Online Textbook Platform, Centralized.". **This text is not required.** _It will soon be possible to update this header via the Conductor interface._
+  * **Campus Commons Welcome Message**: A block of text placed at the top of the Catalog Search interface, used to welcome users to the Campus Commons, e.g. "LibreCommons hosts curated Open Educational Resources from all 14 LibreTexts libraries in one convenient location. LibreCommons, the LibreTexts Libraries, and all of our resources are accessible to everyone via the internet, completely free. We believe everyone should have access to knowledge.". **This text is not required.** _It will soon be possible to update this text via the Conductor interface._
+* Links:
+  * **About Link**: A standard link to the organization's About page, or the main page if one is not provisioned.
+* Assets:
+  * **Cover Photo**: A _download_ link to the organization's large cover photo, displayed on the Campus Commons jumbotron. Dimensions should be _at least_ 1920x1080. _Organization logos should not be used as the Cover Photo._
+  * **Large Logo**: A _download_ link to the  organization's main/large logo. This is typically an extended wordmark. Logo should preferably  have a transparent background. Resolution should be high enough to avoid blurring on digital screens.
+  * **Medium Logo**: A _download_ link to the  organization's medium-sized logo. This is typically a standard, non-extended wordmark. Logo should preferably have a transparent background. Resolution should be high enough to avoid blurring on digital screens. _If the organization does not have distinct large/medium logos, the same logo can be used for both._
+  * **Small Logo**: A _download_ link to the  organization's smallest logo. This is typically the same style used for favicons or simplified communications branding. Logo should preferably have a transparent background. Dimensions should be approximately 800x800. _The Small Logo is not currently implemented in any portion of Commons or Conductor, but has been provisioned for possible future customizations. Ergo, it is not required for the initial Commons launch._
