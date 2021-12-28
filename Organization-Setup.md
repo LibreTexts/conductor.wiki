@@ -1,5 +1,5 @@
 Information needed to setup a Campus Commons & Conductor instance:
-* **Organization Subdomain**: This value is used to place the Campus Commons on the `libretexts.org` subdomain, e.g. `uconductor.libretexts.org`. _This value should be chosen in cooperation with the LibreTexts team._
+* **Organization Subdomain**: This value is used to place the Campus Commons on the `libretexts.org` subdomain, e.g. `uconductor.commons.libretexts.org`. _This value should be chosen in cooperation with the LibreTexts team._
 * **Name**: The organization's full name, e.g. "The University of Conductor".
 * **Short Name**: The organization's shortened name, e.g. "U of Conductor". _If the organization does not have a common shortened name, it is acceptable to use the Name in place._
 * **Abbreviation**: The organization's abbreviation, e.g. "UoC". _If the organization does not have a common abbreviation, it is acceptable to use the Name or Short Name in place._
